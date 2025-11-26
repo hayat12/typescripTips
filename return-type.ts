@@ -5,8 +5,8 @@ function getUserDetails(id:string){
         name: "Hayatullah Rahnamoon",
         age: 32,
         address: {
-            city: "New Delhi",
-            country: "India",
+            city: "Berlin",
+            country: "Germany",
             postcode: 123456
         }
     }
@@ -18,8 +18,8 @@ const details:TViewUserDetails = {
     id: "1",
     age: 32,
     address: {
-        city: "Bamyan",
-        country: "Afg",
+        city: "New Yark",
+        country: "US",
         postcode: 12344
     }
 }
